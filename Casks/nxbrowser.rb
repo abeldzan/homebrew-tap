@@ -1,6 +1,6 @@
 cask "nxbrowser" do
-  version "0.1.10"
-  sha256 "7be6f3db9b87d705902de36290a7deb55afedffc1bd3586b0e1f62a98520039a"
+  version "0.1.11"
+  sha256 "b6411e3cccdf0a3b77393219af7a449c8e59fe3b9e3a17d42393d26504b41b41"
 
   url "https://github.com/abeldzan/nx-browser/releases/download/v#{version}/NxBrowser.dmg"
   name "NxBrowser"

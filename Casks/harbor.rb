@@ -5,7 +5,7 @@ cask "harbor" do
   url "https://github.com/abeldzan/harbor/releases/download/v#{version}/Harbor.dmg"
   name "Harbor"
   desc "Docker, Kubernetes, Linux and Windows in one app"
-  homepage "https://abeldzan.github.io/harbor/"
+  homepage "https://harbor.abeldzan.dev/"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe

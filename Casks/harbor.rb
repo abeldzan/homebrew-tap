@@ -1,6 +1,6 @@
 cask "harbor" do
-  version "0.1.1"
-  sha256 "23be974e28de4d622477c7a5741037c1d5b460d0e268741b43ce6e2ec42e8cda"
+  version "0.1.3"
+  sha256 "e45d9012d4cce09337acaa3aa28dcf9d25607dbba1d6e3888410d3946aa526cd"
 
   url "https://github.com/abeldzan/harbor/releases/download/v#{version}/Harbor.dmg"
   name "Harbor"
